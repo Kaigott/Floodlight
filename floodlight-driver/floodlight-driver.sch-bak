@@ -1,4 +1,135 @@
-EESchema Schematic File Version 2
-EELAYER 25 0
+EESchema Schematic File Version 4
+EELAYER 30 0
 EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L driver-chip:TS19371 U?
+U 1 1 5F069772
+P 4650 3500
+F 0 "U?" H 4700 3450 50  0000 R CNN
+F 1 "TS19371" H 4800 3600 50  0000 R CNN
+F 2 "" H 4650 3500 50  0001 C CNN
+F 3 "" H 4650 3500 50  0001 C CNN
+	1    4650 3500
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:L L?
+U 1 1 5F069ADB
+P 4650 2850
+F 0 "L?" V 4840 2850 50  0000 C CNN
+F 1 "10uH" V 4749 2850 50  0000 C CNN
+F 2 "" H 4650 2850 50  0001 C CNN
+F 3 "~" H 4650 2850 50  0001 C CNN
+	1    4650 2850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 5F069E54
+P 5550 3550
+F 0 "C?" H 5665 3596 50  0000 L CNN
+F 1 "4.7uF" H 5665 3505 50  0000 L CNN
+F 2 "" H 5588 3400 50  0001 C CNN
+F 3 "~" H 5550 3550 50  0001 C CNN
+	1    5550 3550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:D_Schottky D?
+U 1 1 5F06A12E
+P 5150 2850
+F 0 "D?" H 5150 2633 50  0000 C CNN
+F 1 "D_Schottky" H 5150 2724 50  0000 C CNN
+F 2 "" H 5150 2850 50  0001 C CNN
+F 3 "~" H 5150 2850 50  0001 C CNN
+	1    5150 2850
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 5F06A40C
+P 6450 3150
+F 0 "C?" H 6565 3196 50  0000 L CNN
+F 1 "C" H 6565 3105 50  0000 L CNN
+F 2 "" H 6488 3000 50  0001 C CNN
+F 3 "~" H 6450 3150 50  0001 C CNN
+	1    6450 3150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 5F06A96D
+P 7200 3550
+F 0 "D?" H 7193 3295 50  0000 C CNN
+F 1 "LED" H 7193 3386 50  0000 C CNN
+F 2 "" H 7200 3550 50  0001 C CNN
+F 3 "~" H 7200 3550 50  0001 C CNN
+	1    7200 3550
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	4800 2850 5000 2850
+Wire Wire Line
+	4800 2850 4800 3050
+Connection ~ 4800 2850
+Wire Wire Line
+	4500 3050 4500 2850
+$Comp
+L Connector:Screw_Terminal_01x02 J?
+U 1 1 5F06C6EC
+P 3400 2850
+F 0 "J?" H 3318 3067 50  0000 C CNN
+F 1 "Screw_Terminal_01x02" H 3318 2976 50  0000 C CNN
+F 2 "" H 3400 2850 50  0001 C CNN
+F 3 "~" H 3400 2850 50  0001 C CNN
+	1    3400 2850
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	3600 2850 3900 2850
+Connection ~ 4500 2850
+$Comp
+L Device:C C?
+U 1 1 5F06FDE7
+P 3900 3000
+F 0 "C?" H 4015 3046 50  0000 L CNN
+F 1 "4.7uF" H 4015 2955 50  0000 L CNN
+F 2 "" H 3938 2850 50  0001 C CNN
+F 3 "~" H 3900 3000 50  0001 C CNN
+	1    3900 3000
+	1    0    0    -1  
+$EndComp
+Connection ~ 3900 2850
+Wire Wire Line
+	3900 2850 4500 2850
+$Comp
+L power:GND #PWR?
+U 1 1 5F070313
+P 3900 3150
+F 0 "#PWR?" H 3900 2900 50  0001 C CNN
+F 1 "GND" H 3905 2977 50  0000 C CNN
+F 2 "" H 3900 3150 50  0001 C CNN
+F 3 "" H 3900 3150 50  0001 C CNN
+	1    3900 3150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3700 2950 3600 2950
+Wire Wire Line
+	3900 3150 3700 3150
+Wire Wire Line
+	3700 3150 3700 2950
+Connection ~ 3900 3150
 $EndSCHEMATC

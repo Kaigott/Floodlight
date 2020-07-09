@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name driver-chip)(type Legacy)(uri ${KIPRJMOD}/driver-chip.lib)(options "")(descr ""))
+)

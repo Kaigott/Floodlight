@@ -1,0 +1,5 @@
+(fp_lib_table
+  (lib (name sot-26)(type KiCad)(uri ${KIPRJMOD}/sot-26.pretty)(options "")(descr ""))
+  (lib (name cd54np)(type KiCad)(uri ${KIPRJMOD}/cd54np.pretty)(options "")(descr ""))
+  (lib (name mss1p6)(type KiCad)(uri ${KIPRJMOD}/mss1p6.pretty)(options "")(descr ""))
+)

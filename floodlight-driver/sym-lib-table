@@ -1,3 +1,4 @@
 (sym_lib_table
   (lib (name driver-chip)(type Legacy)(uri ${KIPRJMOD}/driver-chip.lib)(options "")(descr ""))
+  (lib (name basic-rescue)(type Legacy)(uri /home/kai/git/kduino/basic/basic-rescue.lib)(options "")(descr ""))
 )

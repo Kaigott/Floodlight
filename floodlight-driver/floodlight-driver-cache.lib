@@ -1,29 +1,6 @@
 EESchema-LIBRARY Version 2.4
 #encoding utf-8
 #
-# Connector_Generic_Conn_01x04
-#
-DEF Connector_Generic_Conn_01x04 J 0 40 Y N 1 F N
-F0 "J" 0 200 50 H V C CNN
-F1 "Connector_Generic_Conn_01x04" 0 -300 50 H V C CNN
-F2 "" 0 0 50 H I C CNN
-F3 "" 0 0 50 H I C CNN
-$FPLIST
- Connector*:*_1x??_*
-$ENDFPLIST
-DRAW
-S -50 -195 0 -205 1 1 6 N
-S -50 -95 0 -105 1 1 6 N
-S -50 5 0 -5 1 1 6 N
-S -50 105 0 95 1 1 6 N
-S -50 150 50 -250 1 1 10 f
-X Pin_1 1 -200 100 150 R 50 50 1 1 P
-X Pin_2 2 -200 0 150 R 50 50 1 1 P
-X Pin_3 3 -200 -100 150 R 50 50 1 1 P
-X Pin_4 4 -200 -200 150 R 50 50 1 1 P
-ENDDRAW
-ENDDEF
-#
 # Connector_Generic_Conn_01x06
 #
 DEF Connector_Generic_Conn_01x06 J 0 40 Y N 1 F N
@@ -205,26 +182,6 @@ X ~ 2 0 -150 110 U 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# Device_CP_Small
-#
-DEF Device_CP_Small C 0 10 N N 1 F N
-F0 "C" 10 70 50 H V L CNN
-F1 "Device_CP_Small" 10 -80 50 H V L CNN
-F2 "" 0 0 50 H I C CNN
-F3 "" 0 0 50 H I C CNN
-$FPLIST
- CP_*
-$ENDFPLIST
-DRAW
-S -60 -12 60 -27 0 1 0 F
-S -60 27 60 12 0 1 0 N
-P 2 0 1 0 -50 60 -30 60 N
-P 2 0 1 0 -40 50 -40 70 N
-X ~ 1 0 100 73 D 50 50 1 1 P
-X ~ 2 0 -100 73 U 50 50 1 1 P
-ENDDRAW
-ENDDEF
-#
 # Device_C_Small
 #
 DEF Device_C_Small C 0 10 N N 1 F N
@@ -281,28 +238,6 @@ P 4 0 1 10 50 50 50 -50 -50 0 50 50 N
 P 6 0 1 10 -75 25 -75 50 -50 50 -50 -50 -25 -50 -25 -25 N
 X K 1 -150 0 100 R 50 50 1 1 P
 X A 2 150 0 100 L 50 50 1 1 P
-ENDDRAW
-ENDDEF
-#
-# Device_D_Small
-#
-DEF Device_D_Small D 0 10 N N 1 F N
-F0 "D" -50 80 50 H V L CNN
-F1 "Device_D_Small" -150 -80 50 H V L CNN
-F2 "" 0 0 50 V I C CNN
-F3 "" 0 0 50 V I C CNN
-$FPLIST
- TO-???*
- *_Diode_*
- *SingleDiode*
- D_*
-$ENDFPLIST
-DRAW
-P 2 0 1 10 -30 -40 -30 40 N
-P 2 0 1 0 -30 0 30 0 N
-P 4 0 1 10 30 -40 -30 0 30 40 30 -40 N
-X K 1 -100 0 70 R 50 50 1 1 P
-X A 2 100 0 70 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
@@ -367,6 +302,59 @@ P 5 0 1 0 -120 -30 -180 -90 -150 -90 -180 -90 -180 -60 N
 P 5 0 1 0 -70 -30 -130 -90 -100 -90 -130 -90 -130 -60 N
 X K 1 -150 0 100 R 50 50 1 1 P
 X A 2 150 0 100 L 50 50 1 1 P
+ENDDRAW
+ENDDEF
+#
+# Device_LED_RGB
+#
+DEF Device_LED_RGB D 0 0 Y N 1 F N
+F0 "D" 0 370 50 H V C CNN
+F1 "Device_LED_RGB" 0 -350 50 H V C CNN
+F2 "" 0 -50 50 H I C CNN
+F3 "" 0 -50 50 H I C CNN
+$FPLIST
+ LED*
+ LED_SMD:*
+ LED_THT:*
+$ENDFPLIST
+DRAW
+T 0 -75 -250 50 0 0 0 B Normal 0 C C
+T 0 -75 -50 50 0 0 0 G Normal 0 C C
+T 0 -75 150 50 0 0 0 R Normal 0 C C
+S 50 -50 50 50 0 1 0 N
+S 50 50 50 50 0 1 0 N
+S 50 150 50 250 0 1 0 N
+S 50 250 50 250 0 1 0 N
+S 110 330 -110 -300 0 1 10 f
+P 2 0 1 0 -50 -200 -100 -200 N
+P 2 0 1 0 -50 -200 50 -200 N
+P 2 0 1 10 -50 -150 -50 -250 N
+P 2 0 1 0 -50 0 -100 0 N
+P 2 0 1 10 -50 50 -50 -50 N
+P 2 0 1 0 -50 200 -100 200 N
+P 2 0 1 0 -50 200 50 200 N
+P 2 0 1 10 -50 250 -50 150 N
+P 2 0 1 0 50 -200 100 -200 N
+P 2 0 1 0 50 0 -50 0 N
+P 2 0 1 0 50 0 100 0 N
+P 2 0 1 0 50 200 100 200 N
+P 3 0 1 0 -50 50 -50 -50 -50 -50 N
+P 3 0 1 0 -50 250 -50 150 -50 150 N
+P 4 0 1 10 50 -150 50 -250 -50 -200 50 -150 N
+P 4 0 1 10 50 50 50 -50 -50 0 50 50 N
+P 4 0 1 10 50 250 50 150 -50 200 50 250 N
+P 5 0 1 0 -40 -150 20 -90 -10 -90 20 -90 20 -120 N
+P 5 0 1 0 -40 50 20 110 -10 110 20 110 20 80 N
+P 5 0 1 0 -40 250 20 310 -10 310 20 310 20 280 N
+P 5 0 1 0 0 -150 60 -90 30 -90 60 -90 60 -120 N
+P 5 0 1 0 0 50 60 110 30 110 60 110 60 80 N
+P 5 0 1 0 0 250 60 310 30 310 60 310 60 280 N
+X RK 1 -200 200 100 R 50 50 1 1 P
+X GK 2 -200 0 100 R 50 50 1 1 P
+X BK 3 -200 -200 100 R 50 50 1 1 P
+X BA 4 200 -200 100 L 50 50 1 1 P
+X GA 5 200 0 100 L 50 50 1 1 P
+X RA 6 200 200 100 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
@@ -457,26 +445,6 @@ X B 2 200 0 100 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# basic-rescue_LM317MDT-TR-2020-02-16_16-52-51
-#
-DEF basic-rescue_LM317MDT-TR-2020-02-16_16-52-51 CR 0 10 Y Y 1 L N
-F0 "CR" 1300 400 60 H V C CNN
-F1 "basic-rescue_LM317MDT-TR-2020-02-16_16-52-51" 1300 300 60 H V C CNN
-F2 "DPAK" 1300 240 60 H I C CNN
-F3 "" 0 0 60 H V C CNN
-$FPLIST
- DPAK
- DPAK-M
- DPAK-L
-$ENDFPLIST
-DRAW
-S 1500 100 1800 -150 1 1 0 N
-X ADJ 1 1650 -250 100 U 59 39 1 1 U
-X IN 2 1400 0 100 R 59 39 1 1 U
-X OUT 3 1900 0 100 L 59 39 1 1 U
-ENDDRAW
-ENDDEF
-#
 # dk_Embedded-Microcontrollers_ATMEGA328P-PU
 #
 DEF dk_Embedded-Microcontrollers_ATMEGA328P-PU U 0 40 Y Y 1 F N
@@ -526,55 +494,6 @@ X PB6 9 -500 500 150 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# dk_Interface-Controllers_FT232RL-REEL
-#
-DEF dk_Interface-Controllers_FT232RL-REEL U 0 40 Y Y 1 F N
-F0 "U" -500 450 60 H V C CNN
-F1 "dk_Interface-Controllers_FT232RL-REEL" -100 -800 60 V V L CNN
-F2 "digikey-footprints:SSOP-28_W5.30mm" 200 200 60 H I L CNN
-F3 "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf" 200 300 60 H I L CNN
-F4 "768-1007-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
-F5 "FT232RL-REEL" 200 500 60 H I L CNN "MPN"
-F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
-F7 "Interface - Controllers" 200 700 60 H I L CNN "Family"
-F8 "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
-F9 "/product-detail/en/ftdi-future-technology-devices-international-ltd/FT232RL-REEL/768-1007-1-ND/1836402" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC USB FS SERIAL UART 28-SSOP" 200 1000 60 H I L CNN "Description"
-F11 "FTDI, Future Technology Devices International Ltd" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
-DRAW
-S -600 400 300 -1100 0 1 0 f
-X TXD 1 400 -100 100 L 50 50 1 1 O
-X DCD 10 -700 -400 100 R 50 50 1 1 I
-X CTS 11 -700 -500 100 R 50 50 1 1 I
-X CBUS4 12 -700 -600 100 R 50 50 1 1 B
-X CBUS2 13 -700 -700 100 R 50 50 1 1 B
-X CBUS3 14 -700 -800 100 R 50 50 1 1 B
-X USBDP 15 -700 300 100 R 50 50 1 1 B
-X USBDM 16 -700 200 100 R 50 50 1 1 B
-X 3V3OUT 17 400 100 100 L 50 50 1 1 P
-X GND 18 -100 -1200 100 U 50 50 1 1 W
-X RESET 19 -700 100 100 R 50 50 1 1 I
-X DTR 2 400 -200 100 L 50 50 1 1 O
-X VCC 20 -100 500 100 D 50 50 1 1 W
-X GND 21 0 -1200 100 U 50 50 1 1 W
-X CBUS1 22 -700 -900 100 R 50 50 1 1 B
-X CBUS0 23 -700 -1000 100 R 50 50 1 1 B
-X NC 24 400 -600 100 L 50 50 1 1 N
-X AGND 25 100 -1200 100 U 50 50 1 1 W
-X TEST 26 200 -1200 100 U 50 50 1 1 W
-X OSCI 27 -700 0 100 R 50 50 1 1 I
-X OSCO 28 400 0 100 L 50 50 1 1 O
-X RTS 3 400 -300 100 L 50 50 1 1 O
-X VCCIO 4 -200 500 100 D 50 50 1 1 W
-X RXD 5 -700 -100 100 R 50 50 1 1 I
-X RI 6 -700 -200 100 R 50 50 1 1 I
-X GND 7 -200 -1200 100 U 50 50 1 1 W
-X NC 8 400 -500 100 L 50 50 1 1 N
-X DSR 9 -700 -300 100 R 50 50 1 1 I
-ENDDRAW
-ENDDEF
-#
 # dk_PMIC-LED-Drivers_TPS61165DBVR
 #
 DEF dk_PMIC-LED-Drivers_TPS61165DBVR U 0 40 Y Y 1 F N
@@ -599,31 +518,6 @@ X SW 3 300 100 100 L 50 50 1 1 w
 X GND 4 0 -300 100 U 50 50 1 1 W
 X COMP 5 -400 -100 100 R 50 50 1 1 P
 X FB 6 -400 0 100 R 50 50 1 1 P
-ENDDRAW
-ENDDEF
-#
-# dk_PMIC-Voltage-Regulators-Linear_LD1117S33CTR
-#
-DEF dk_PMIC-Voltage-Regulators-Linear_LD1117S33CTR U 0 20 Y Y 1 F N
-F0 "U" 50 150 60 H V C CNN
-F1 "dk_PMIC-Voltage-Regulators-Linear_LD1117S33CTR" 50 250 60 H V C CNN
-F2 "digikey-footprints:SOT-223" 200 200 60 H I L CNN
-F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/99/3b/7d/91/91/51/4b/be/CD00000544.pdf/files/CD00000544.pdf/jcr:content/translations/en.CD00000544.pdf" 200 300 60 H I L CNN
-F4 "497-1241-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
-F5 "LD1117S33CTR" 200 500 60 H I L CNN "MPN"
-F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
-F7 "PMIC - Voltage Regulators - Linear" 200 700 60 H I L CNN "Family"
-F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/99/3b/7d/91/91/51/4b/be/CD00000544.pdf/files/CD00000544.pdf/jcr:content/translations/en.CD00000544.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
-F9 "/product-detail/en/stmicroelectronics/LD1117S33CTR/497-1241-1-ND/586241" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC REG LINEAR 3.3V 800MA SOT223" 200 1000 60 H I L CNN "Description"
-F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
-DRAW
-S -200 100 300 -200 1 1 0 f
-X GND 1 0 -300 100 U 50 50 1 1 W
-X VOUT 2 400 0 100 L 50 50 1 1 w
-X VIN 3 -300 0 100 R 50 50 1 1 W
-X VOUT 4 400 -100 100 L 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #

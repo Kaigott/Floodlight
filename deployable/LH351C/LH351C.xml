@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\amkkp\git\floodlight\deployable\LH351C\LH351C.kicad_sch</source>
+    <date>2/12/2023 11:30:16 AM</date>
+    <tool>Eeschema (6.0.10)</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>LH351C.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D1">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d840e476-d777-406e-80db-12b86fb3d55d</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8efd7a08-c267-497b-b970-93e336948f76</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9808ae18-ebca-4a7e-9014-29b1cf79b4c4</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d943af1b-6ae5-40a9-8786-d8ec65b3b1ae</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>595baceb-e680-4e51-b467-0bdf4065f635</tstamps>
+    </comp>
+    <comp ref="D6">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85595427-2548-4a5c-b03b-a78cc4680cc1</tstamps>
+    </comp>
+    <comp ref="D7">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ccba7fc-2a83-4a57-8183-55b5ef0748a3</tstamps>
+    </comp>
+    <comp ref="D8">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05bf8e01-abc9-4b0b-bc21-a19cebbd8a8a</tstamps>
+    </comp>
+    <comp ref="D9">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7db1d2e4-b8ca-4f6f-bedc-15705e269b13</tstamps>
+    </comp>
+    <comp ref="D10">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>292bb714-4eab-49ec-92b6-27bf2dce5ca2</tstamps>
+    </comp>
+    <comp ref="D11">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bef7861a-e74e-42db-805f-e9d34b8b88ba</tstamps>
+    </comp>
+    <comp ref="D12">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67833e8a-a9f5-4b5b-9348-601292afa91c</tstamps>
+    </comp>
+    <comp ref="D13">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6717fa0a-25c5-4c2e-90d9-9c477e6f351c</tstamps>
+    </comp>
+    <comp ref="D14">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30c502cf-4e4f-4081-a941-ac505edbe53f</tstamps>
+    </comp>
+    <comp ref="D15">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57258d38-2672-48af-828f-6f51b7627ede</tstamps>
+    </comp>
+    <comp ref="D16">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd667432-db99-42c2-96c9-ed207396272e</tstamps>
+    </comp>
+    <comp ref="D17">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f170e8db-a4d9-4c50-9e63-973e4c278f24</tstamps>
+    </comp>
+    <comp ref="D18">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ef46d20-7efc-41ae-baef-edd80ede5676</tstamps>
+    </comp>
+    <comp ref="D19">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>800b0ca5-41c8-4ba5-8149-51689bb84898</tstamps>
+    </comp>
+    <comp ref="D20">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8898f44f-4444-455c-acaf-9175e7b34635</tstamps>
+    </comp>
+    <comp ref="D21">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10a1cc6e-be49-4d6a-b53e-2162bc7bc48d</tstamps>
+    </comp>
+    <comp ref="D22">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2ba5025-5b9e-43d0-b2e8-90d71e5c0d34</tstamps>
+    </comp>
+    <comp ref="D23">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20c91147-24a0-4424-9da7-cd854ed241d5</tstamps>
+    </comp>
+    <comp ref="D24">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdff24ef-7b7a-4bb3-8bf3-2b7b31dc8674</tstamps>
+    </comp>
+    <comp ref="D25">
+      <value>LED_Pad</value>
+      <footprint>LH351B:LH351B</footprint>
+      <libsource lib="Device" part="LED_Pad" description="Light emitting diode with pad"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>028282cd-0548-4def-b971-8046490cde0d</tstamps>
+    </comp>
+    <comp ref="H1">
+      <value>MountingHole</value>
+      <footprint>LEDil:VIRPI</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af7db70f-ba60-499e-bd87-8694cf96c8ca</tstamps>
+    </comp>
+    <comp ref="H5">
+      <value>MountingHole_Pad</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8fb2c09-5af7-4ff0-ad11-078849c2dd9f</tstamps>
+    </comp>
+    <comp ref="H6">
+      <value>MountingHole_Pad</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77fd3db2-de61-4a79-8cba-557598b39135</tstamps>
+    </comp>
+    <comp ref="H7">
+      <value>MountingHole_Pad</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ecb39ee-962e-4f74-b64f-a882dc008c9d</tstamps>
+    </comp>
+    <comp ref="H8">
+      <value>MountingHole_Pad</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34d92f3a-f0c6-4299-9f46-fbcfd9049124</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x02</value>
+      <footprint>Connector_JST:JST_ACH_BM02B-ACHSS-GAN-ETF_1x02-1MP_P1.20mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1958535d-38d3-402f-940f-7bd7e1369e05</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x01</value>
+      <footprint>Connector_Wire:SolderWirePad_1x01_SMD_1x2mm</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x01" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca9a37ff-3131-4532-bf13-9035cfe30f5c</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x01</value>
+      <footprint>Connector_Wire:SolderWirePad_1x01_SMD_1x2mm</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x01" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="LH351C.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25e33683-c5c7-4548-84f2-2ac63a6cc32a</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector_Generic" part="Conn_01x01">
+      <description>Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x01</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED_Pad">
+      <description>Light emitting diode with pad</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED_Pad</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="PAD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Datasheet">~</field>
+      </fields>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector_Generic">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Mechanical.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/PAD">
+      <node ref="D1" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D10" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D11" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D12" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D13" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D14" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D15" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D16" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D17" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D18" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D19" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D2" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D20" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D21" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D22" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D23" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D24" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D25" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D4" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D5" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D6" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D7" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D8" pin="3" pinfunction="PAD" pintype="passive"/>
+      <node ref="D9" pin="3" pinfunction="PAD" pintype="passive"/>
+    </net>
+    <net code="2" name="GND">
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="3" name="Net-(D1-Pad2)">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="4" name="Net-(D2-Pad2)">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(D3-Pad2)">
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(D4-Pad2)">
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(D5-Pad2)">
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(D6-Pad2)">
+      <node ref="D6" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(D7-Pad2)">
+      <node ref="D7" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(D8-Pad2)">
+      <node ref="D8" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(D10-Pad1)">
+      <node ref="D10" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(D10-Pad2)">
+      <node ref="D10" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D11" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(D11-Pad2)">
+      <node ref="D11" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D12" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(D12-Pad2)">
+      <node ref="D12" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D13" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(D13-Pad2)">
+      <node ref="D13" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D14" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(D14-Pad2)">
+      <node ref="D14" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D15" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(D15-Pad2)">
+      <node ref="D15" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D16" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(D16-Pad2)">
+      <node ref="D16" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D17" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(D17-Pad2)">
+      <node ref="D17" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D18" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(D18-Pad2)">
+      <node ref="D18" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D19" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(D19-Pad2)">
+      <node ref="D19" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D20" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(D20-Pad2)">
+      <node ref="D20" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D21" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(D21-Pad2)">
+      <node ref="D21" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D22" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(D22-Pad2)">
+      <node ref="D22" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D23" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(D23-Pad2)">
+      <node ref="D23" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D24" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(D24-Pad2)">
+      <node ref="D24" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D25" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="27" name="VCC">
+      <node ref="D25" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

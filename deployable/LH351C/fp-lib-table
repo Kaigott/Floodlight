@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "LH351B")(type "KiCad")(uri "C:/Users/amkkp/git/spotlight/libs/LH351B.pretty")(options "")(descr ""))
+  (lib (name "LEDil")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/deployable/LEDil.pretty")(options "")(descr ""))
+)

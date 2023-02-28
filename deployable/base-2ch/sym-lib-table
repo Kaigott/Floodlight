@@ -1,0 +1,6 @@
+(sym_lib_table
+  (lib (name "MPS9486")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/2023-02-02_08-30-26/2023-02-02_08-30-26.kicad_sym")(options "")(descr ""))
+  (lib (name "MCU_RaspberryPi_and_Boards")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/KiCad-RP-Pico-main/RP-Pico Libraries/MCU_RaspberryPi_and_Boards.kicad_sym")(options "")(descr ""))
+  (lib (name "PDSE1-S5-S3-S")(type "Legacy")(uri "C:/Users/amkkp/git/floodlight/libs/PDSE1/PDSE1-S5-S3-S.lib")(options "")(descr ""))
+  (lib (name "2023-02-06_21-39-44")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/SSM6N/2023-02-06_21-39-44.kicad_sym")(options "")(descr ""))
+)

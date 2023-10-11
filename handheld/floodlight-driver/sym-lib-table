@@ -1,4 +1,6 @@
 (sym_lib_table
-  (lib (name driver-chip)(type Legacy)(uri ${KIPRJMOD}/driver-chip.lib)(options "")(descr ""))
-  (lib (name basic-rescue)(type Legacy)(uri /home/kai/git/kduino/basic/basic-rescue.lib)(options "")(descr ""))
+  (version 7)
+  (lib (name "driver-chip")(type "Legacy")(uri "${KIPRJMOD}/driver-chip.lib")(options "")(descr ""))
+  (lib (name "basic-rescue")(type "Legacy")(uri "/home/kai/git/kduino/basic/basic-rescue.lib")(options "")(descr ""))
+  (lib (name "floodlight-driver-rescue")(type "KiCad")(uri "${KIPRJMOD}/floodlight-driver-rescue.kicad_sym")(options "")(descr ""))
 )

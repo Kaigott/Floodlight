@@ -1,6 +1,9 @@
 (fp_lib_table
+  (version 7)
   (lib (name "MCU_RaspberryPi_and_Boards")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/KiCad-RP-Pico-main/RP-Pico Libraries/MCU_RaspberryPi_and_Boards.pretty")(options "")(descr ""))
   (lib (name "PDSE1")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/PDSE1")(options "")(descr ""))
   (lib (name "footprints")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs/2023-02-02_08-30-26/footprints.pretty")(options "")(descr ""))
   (lib (name "libs")(type "KiCad")(uri "C:/Users/amkkp/git/floodlight/libs")(options "")(descr ""))
+  (lib (name "EAST1616")(type "KiCad")(uri "C:/Users/amkkp/git/spotlight/libs/EAST1616")(options "")(descr ""))
+  (lib (name "libs2")(type "KiCad")(uri "C:/Users/amkkp/git/multicell-battery-monitor/libs")(options "")(descr ""))
 )
